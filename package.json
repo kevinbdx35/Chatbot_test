@@ -1,0 +1,21 @@
+{
+  "name": "chatbot-mma",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["mma", "chatbot", "react"],
+  "author": "",
+  "license": "ISC",
+  "description": "Chatbot orienté MMA avec React et React ChatBotify",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "react": "^19.2.0",
+    "react-chatbotify": "^2.5.0",
+    "react-dom": "^19.2.0",
+    "vite": "^7.2.4"
+  }
+}
